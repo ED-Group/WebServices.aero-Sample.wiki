@@ -1,6 +1,6 @@
 * [Главная](/ED-Group/WebServices.aero-Sample/wiki)
 
-**Base:**
+**Базовый поиск:**
 
 * [AviaSearch](/ED-Group/WebServices.aero-Sample/wiki/AviaSearch)
 * [AviaSearchFilter](/ED-Group/WebServices.aero-Sample/wiki/AviaSearchFilter)
@@ -34,7 +34,7 @@
 
 * [PaymentAction](/ED-Group/WebServices.aero-Sample/wiki/PaymentAction)
 
-**Extended:**
+**Расширенный поиск:**
 
 * [AviaSearch](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedSearch)
 * [AviaSearchFilter](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedSearchFilter)
