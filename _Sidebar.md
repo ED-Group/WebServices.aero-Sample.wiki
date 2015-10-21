@@ -1,1 +1,1 @@
-* [Главная](../)
+* [Главная](/WebServices.aero-Sample/wiki)
