@@ -81,7 +81,7 @@ Content-Type: application/x-www-form-urlencoded
 Стандартная последовательность запросов:
 
 ## 1. AviaSearch
-Поиск авиабилетов. ([Подробнее...](/AviaSearch))
+Поиск авиабилетов. ([Подробнее...](./AviaSearch))
 
 ```
 POST http://ws.demo.webservices.aero/ HTTP/1.1
