@@ -1,1 +1,1 @@
-* [Главная](/WebServices.aero-Sample/wiki)
+* [Главная](/ED-Group/WebServices.aero-Sample/wiki)
