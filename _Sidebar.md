@@ -50,3 +50,8 @@
 
 * [AviaSearchIsExtended](/ED-Group/WebServices.aero-Sample/wiki/AviaSearchIsExtended)<br>
 [AviaBookIsExtended](/ED-Group/WebServices.aero-Sample/wiki/AviaBookIsExtended)
+
+**Страховки:**
+
+* [AviaList](/ED-Group/WebServices.aero-Sample/wiki/Insurance-AviaList)<br>
+[AviaBook](/ED-Group/WebServices.aero-Sample/wiki/Insurance-AviaBook)
