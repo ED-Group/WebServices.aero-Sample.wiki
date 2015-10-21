@@ -75,8 +75,13 @@ Content-Type: application/x-www-form-urlencoded
 {"jsonrpc":"2.0","id":1,"method":"Ping","params":[{"Type":"Site","System":"Agent","Key":"XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX","UserIP":"127.0.0.1","UserUUID":""},{"Test":"OK!"},{"Compress":"","Format":"Combined","Return":"ByTimelimit","Language":"RU","Currency":["RUB"],"Timelimit":120}]}
 ````
 
+
+***
+
+Стандартная последовательность запросов:
+
 ## 1. AviaSearch
-Поиск авиабилетов.
+Поиск авиабилетов. ([Подробнее...](../../wiki/AviaSearch))
 
 ```
 POST http://ws.demo.webservices.aero/ HTTP/1.1
