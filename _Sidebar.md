@@ -53,5 +53,5 @@
 
 **Страховки:**
 
-* [AviaList](/ED-Group/WebServices.aero-Sample/wiki/Insurance-AviaList)<br>
-[AviaBook](/ED-Group/WebServices.aero-Sample/wiki/Insurance-AviaBook)
+* [AviaList](/ED-Group/WebServices.aero-Sample/wiki/Insurance:-AviaList)<br>
+[AviaBook](/ED-Group/WebServices.aero-Sample/wiki/Insurance:-AviaBook)
