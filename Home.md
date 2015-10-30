@@ -92,7 +92,10 @@ PS. На сайте: http://json.parser.online.fr можно раскодиро�
 	// Сумма сбор, Валюта сбора (RUB, EUR, USD... PRS—%), Применение сбора (Traveller,TravellerSegment,Total)
 	"TariffService":100,
 	"TariffServiceCurrency":"RUB",
-	"TariffServiceParams":"Traveller"
+	"TariffServiceParams":"Traveller",
+	
+	// Список перевозчиков, исключенных из выдачи
+	"ExcludeAirlines":["SU","UN"]
 }
 ```
 
