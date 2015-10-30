@@ -36,6 +36,66 @@ PS. На сайте: http://json.parser.online.fr можно раскодиро�
 }
 ```
 
+## Параметры
+```
+{
+	// Показатель компрессии: «» или «GZip»
+	"Compress":"",
+	
+	// Формат группировки:
+	// Combined — комбинированный,
+	// FilteredCombined — отфильтрованный (от дубликатов) и скомбинированный,
+	// FilteredCombinedByPriority — отфильтрованный (от дубликатов на основе правил приоритетов) и скомбинированный
+	"Format":"Combined",
+	
+	// Сортировка результатов поиска
+	// Deposit — по стоимости оплаты с Депозита,
+	// CreditCard — по стоимости оплаты Кредитной Картой
+	"Sort": "Deposit",
+	
+	// Флаг запроса из МетаПоиска
+	"MetaSearch":"NO",
+	
+	// Перегруппировка результатов поиска
+	"ReGroup":"YES",
+	
+	// Флаг возврата ответа:
+	// First — сразу как получен один из вариантов (не тестировался),
+	// ByTimelimit — по окончанию поиска, но не более чем значение Timelimit
+	"Return":"ByTimelimit",
+	
+	// Language (в разработке)
+	"Language":"RU",
+	
+	// Валюта результатов
+	"Currency":["RUB"],
+	
+	// Время ожидания ответа. Рекомендуемое значение — 120
+	"Timelimit":120,
+	
+	// ID тарифного плана
+	"Tariff":1001,
+	
+	// Временно не используется
+	"StopIntervalMin":3,
+	"StopIntervalMax":3,
+	
+	// Кол-во возвращаемых рекомендаций при поиске
+	"ReturnOffset":0,
+	"ReturnLimit":50,
+	
+	// Скидка не используется т.к. авиакомпании запрещают
+	"TariffDiscount":0,
+	"TariffDiscountCurrency":120,
+	
+	// Сервисный сбор
+	// Сумма сбор, Валюта сбора (RUB, EUR, USD... PRS—%), Применение сбора (Traveller,TravellerSegment,Total)
+	"TariffService":100,
+	"TariffServiceCurrency":"RUB",
+	"TariffServiceParams":"Traveller"
+}
+```
+
 ## Структура запроса:
 
 ```
