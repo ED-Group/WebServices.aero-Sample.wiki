@@ -15,6 +15,7 @@ Content-Type: application/x-www-form-urlencoded
 ![AviaSearch](https://raw.githubusercontent.com/ED-Group/WebServices.aero-Sample/master/screens/AviaSearch.png "AviaSearch")
 
 
+Центральная часть запроса:
 ```
 {
     // Список маршрутов.
