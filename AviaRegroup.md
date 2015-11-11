@@ -6,4 +6,4 @@
 	{AUTH}, "52a5bf68af632ced0d000013", {PARAMS}
 }
 ```
-
+выдаст результаты поиска в соответствиями с параметрами, указанными в [{PARAMS}](/ED-Group/WebServices.aero-Sample/wiki#%D0%9F%D0%B0%D1%80%D0%B0%D0%BC%D0%B5%D1%82%D1%80%D1%8B).
