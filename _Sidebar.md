@@ -36,20 +36,20 @@
 
 **Расширенный поиск:**
 
-* [AviaSearch](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedSearch)<br>
-[AviaSearchFilter](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedSearchFilter)<br>
-[AviaRegroup](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedRegroup)<br>
-[AviaCalendar](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedCalendar)
+* [Avia/Search](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedSearch)<br>
+[Avia/SearchFilter](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedSearchFilter)<br>
+[Avia/Regroup](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedRegroup)<br>
+[Avia/Calendar](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedCalendar)
 
-* [AviaFareRules](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedFareRules)
+* [Avia/FareRules](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedFareRules)
 
-* [AviaInformation](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedInformation)<br>
-[AviaBook](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedBook)<br>
-[AviaCheck](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedCheck)<br>
-[AviaIssue](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedIssue)
+* [Avia/Information](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedInformation)<br>
+[Avia/Book](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedBook)<br>
+[Avia/Check](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedCheck)<br>
+[Avia/Issue](/ED-Group/WebServices.aero-Sample/wiki/AviaExtendedIssue)
 
-* [AviaSearchIsExtended](/ED-Group/WebServices.aero-Sample/wiki/AviaSearchIsExtended)<br>
-[AviaBookIsExtended](/ED-Group/WebServices.aero-Sample/wiki/AviaBookIsExtended)
+* [Avia/SearchIsExtended](/ED-Group/WebServices.aero-Sample/wiki/AviaSearchIsExtended)<br>
+[Avia/BookIsExtended](/ED-Group/WebServices.aero-Sample/wiki/AviaBookIsExtended)
 
 **Страховки:**
 
