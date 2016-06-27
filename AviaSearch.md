@@ -32,18 +32,21 @@ Content-Type: application/x-www-form-urlencoded
             "Date":"2013-03-20"
         }
     ],
-    
+
     // Логика запроса. Настраивается индивидуально. По-умолчанию: Default
     "Logic":"Default",
-    
+
     // Класс: Econom/Business/First
     "Class":"Econom",
-    
+
     // Кол-во пассажиров
     "Travellers":{
         "ADT":1,
         "CHD":0,
         "INF":0
-    }
+    },
+
+    // Кол-во пересадок: All — любое кол-во; NonStop — только прямые рейсы
+    "Stops":"Econom"
 }
 ```
