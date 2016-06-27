@@ -50,7 +50,7 @@ Content-Type: application/x-www-form-urlencoded
             "Arrival":"MOW",
             "Date":"2013-03-20"
             // ...
-            // доп. параметры как в ред. примере
+            // доп. параметры как в пред. примере
             // ...
         }
     ],
