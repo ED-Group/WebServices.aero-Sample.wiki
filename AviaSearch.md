@@ -32,7 +32,7 @@ Content-Type: application/x-www-form-urlencoded
             "TimeFrom":"0930",
             "TimeTo":"2320",
 
-            // Поиск соседнего аэропорта: Радиус из точки вылета/прилета
+            // Поиск соседнего аэропорта: Радиус из точки вылета/прилета. Значение в километрах
             "DepartureRadius":"300",
             "ArrivalRadius":"300",
 
