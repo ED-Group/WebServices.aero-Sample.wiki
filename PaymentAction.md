@@ -27,29 +27,23 @@ Content-Type: application/x-www-form-urlencoded
 В ответ вы получите ссылку для переадресации пользователя в платежный шлюз.
 
 <br><br>
-**Пример запроса оплаты «с депозита»:**
+**Пример запроса оплаты «с депозита» (центральная часть запроса):**
 ```
-{"jsonrpc":"2.0","id":1,"method":"PaymentAction","params":[
-  {"Type":"Site","System":"Agent","Key":"XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX","UserIP":"127.0.0.1","UserUUID":""},
-  {"ID":"2343-3843","Gate":"Deposit","Salt":"Suvl22lwQi49o3EoF4eC9UYcX37l37","Sign":"033bd94b1168d7e4f0d644c3c95e35bf"},
-  {"Compress":"","Language":"RU"}
-]}
-```
-
-```
+{
 // Номер счета
-"ID":"XXXX-XXXX"
+"ID":"XXXX-XXXX",
 
 // Способ оплаты
-"Gate":"Deposit"
+"Gate":"Deposit",
 
 // Уникальный код, сгенерированный на вашей стороне т.н. «соль», минимум — 20,
 // максимум — 50 символов, только латинские буквы и цифры.
 // Код должен быть уникальным для каждого запроса оплаты.
-"Salt":"Suvl22lwQi49o3EoF4eC9UYcX37l37"
+"Salt":"Suvl22lwQi49o3EoF4eC9UYcX37l37",
 
 // Т.н. «подпись», формирующаяся по формуле:
 // md5(ID:Gate:Salt:Password)
 "Sign":"033bd94b1168d7e4f0d644c3c95e35bf"
+}
 ```
 В ответ получите подтверждение платежа или ошибку.
