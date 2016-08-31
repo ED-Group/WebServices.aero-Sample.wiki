@@ -68,7 +68,7 @@ Content-Type: application/x-www-form-urlencoded
         "INF":0
     },
 
-    // Кол-во пересадок: All — любое кол-во; NonStop — только прямые рейсы
+    // Кол-во пересадок: All — любое кол-во; NonStop — только прямые рейсы; 1, 2, 3...9 — кол-во пересадок
     "Stops":"All"
 }
 ```
