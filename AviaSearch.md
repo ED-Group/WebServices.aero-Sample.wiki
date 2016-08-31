@@ -69,6 +69,6 @@ Content-Type: application/x-www-form-urlencoded
     },
 
     // Кол-во пересадок: All — любое кол-во; NonStop — только прямые рейсы
-    "Stops":"Econom"
+    "Stops":"All"
 }
 ```
