@@ -1,11 +1,11 @@
 Краткий экскурс по подключению к JSON-API.<br>
-Рабочий пример представленного кода: http://sample.demo.webservices.aero/
+Рабочий пример представленного кода: http://sample.demo.webservices.travel/ _(временно не доступен)_
 
-Тестовый Субагентский блок: http://agent.demo.webservices.aero/<br>
-Тестовый Travel Office: http://office.demo.webservices.aero/
+Тестовый Субагентский блок: http://agent.demo.webservices.travel/<br>
+Тестовый Travel Office: http://office.demo.webservices.travel/
 
-Тестовый ключ: **C330CA8C-DCDF-4CA8-A5E0-F5E4E1612440**<br>
-WS TEST: http://ws.demo.webservices.aero/
+Тестовый ключ: **FF596A1C-6C8F-4FF9-A19F-1EFA70ABEEDC**<br>
+WS TEST: http://ws.demo.webservices.travel/
 
 PS. На сайте: http://json.parser.online.fr можно раскодировать JSON и посмотреть массив.
 
