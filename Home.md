@@ -5,8 +5,8 @@
 Тестовый Travel Office: http://office.demo.webservices.travel/
 
 Тестовые ключи:
-* **FF596A1C-6C8F-4FF9-A19F-1EFA70ABEEDC** (Тип авторизации: Site)
-* **33838ADC-17B9-4A7D-931F-E29E1A395453** (Тип авторизации: Application,<br>Password: **Km7jy4G7cYbf0rAgVVWitpPJk7LdMF**)
+* **FF596A1C-6C8F-4FF9-A19F-1EFA70ABEEDC**<br>(Тип авторизации: Site)
+* **33838ADC-17B9-4A7D-931F-E29E1A395453**<br>(Тип авторизации: Application, Password: **Km7jy4G7cYbf0rAgVVWitpPJk7LdMF**)
 
 WS TEST: http://ws.demo.webservices.travel/
 
