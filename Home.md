@@ -99,7 +99,7 @@ PS. На сайте: http://json.parser.online.fr можно раскодиро�
 	"TariffServiceCurrency":"RUB",
 	"TariffServiceParams":"Traveller",
 
-	// Список запрашиваемых перевозчиков
+	// Список запрашиваемых перевозчиков (имеет приоритет перед «ExcludeAirlines»)
 	"ValidAirlines":"SU,U6",
 	// Доступные значения:
 	// Mix — список «ValidAirlines» будет объединен с общими настройками списка перевозчиков
