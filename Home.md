@@ -217,6 +217,7 @@ Content-Type: application/x-www-form-urlencoded
                 "Citizen":"RU",
                 "Document":{
                     "Number":"4505917654",
+                    "Country" : "RU",
                     "ExpireDate":{
                         "Day":"20",
                         "Month":"6",
