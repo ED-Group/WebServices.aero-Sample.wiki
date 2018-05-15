@@ -209,6 +209,7 @@ Content-Type: application/x-www-form-urlencoded
                 "Sex":"Male",
                 "Surname":"IVANOV",
                 "Name":"IVAN",
+                "Patronymic":"IVANOVICH",
                 "Birthday":{
                     "Day":"20",
                     "Month":"6",
