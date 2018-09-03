@@ -72,8 +72,20 @@
         ]
     },
     "Fares":[  
-        {  
+        {
             "Traveller":"ADT", // Пассажир 
+            "Segments":"AER-MOW;MOW-AER", // Сегменты разделенные «;»
+            "Class":"O", // Класс
+            "FareBasis":"OPROW" // Базовый тариф
+        },
+        {
+            "Traveller":"CHD", // Пассажир 
+            "Segments":"AER-MOW;MOW-AER", // Сегменты разделенные «;»
+            "Class":"O", // Класс
+            "FareBasis":"OPROW" // Базовый тариф
+        },
+        {
+            "Traveller":"INF", // Пассажир 
             "Segments":"AER-MOW;MOW-AER", // Сегменты разделенные «;»
             "Class":"O", // Класс
             "FareBasis":"OPROW" // Базовый тариф
