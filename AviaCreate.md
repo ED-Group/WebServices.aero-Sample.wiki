@@ -1,14 +1,7 @@
 Импорт перелёта.
 
-Пример запроса:
+Центральная часть запроса:
 ```
-POST http://ws.demo.webservices.aero/ HTTP/1.1
-Host: ws.demo.webservices.aero
-Accept: */*
-Connection: Keep-Alive
-Content-Length: 502
-Content-Type: application/x-www-form-urlencoded
-
 {  
 	"GDS":"AmadeusWS",
 	"Office":"MOWR111AA",
