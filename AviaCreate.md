@@ -6,6 +6,7 @@
     "GDS":"AmadeusWS",
     "Office":"MOWR111AA",
     "ValidatingAirline":"U6",
+    "CorporateID":"",
     "PNRExpireDate":"2018-09-20 10:30:00", // Таймлимит из GDS
     "Itineraries":[ // Направления
         {  
