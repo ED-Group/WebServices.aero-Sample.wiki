@@ -5,7 +5,7 @@
 {
     "BookID":"5292d908af632c632b00000d",
 
-    // ID варианта из результатов AviaCheck/Check или AviaFares
+    // ID варианта из результатов AviaInformation
     "VariantID":"AEC21C7A-2762-4EB4-9680-3A3A4D29C13F"
 }
 ```
