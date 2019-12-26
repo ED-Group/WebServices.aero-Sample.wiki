@@ -91,7 +91,7 @@ PS. На сайте: http://json.parser.online.fr можно раскодиро�
 	
 	// Скидка не используется т.к. авиакомпании запрещают
 	"TariffDiscount":0,
-	"TariffDiscountCurrency":120,
+	"TariffDiscountCurrency":"RUB",
 	
 	// Сервисный сбор
 	// Сумма сбор, Валюта сбора (RUB, EUR, USD... PRS—%), Применение сбора (Traveller,TravellerSegment,Total)
